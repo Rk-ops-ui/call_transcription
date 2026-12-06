@@ -1,0 +1,7 @@
+.env
+venv/
+input_file/
+processed_reports/
+enhanced_audio/
+__pycache__/
+*.pyc
